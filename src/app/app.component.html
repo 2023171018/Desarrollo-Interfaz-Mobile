@@ -1,0 +1,10 @@
+<!-- Login Component -->
+<app-login 
+  *ngIf="!isLoggedIn" 
+  (loginSuccess)="onLoginSuccess()">
+</app-login>
+
+<!-- Home Component -->
+<app-home 
+  *ngIf="isLoggedIn">
+</app-home>
